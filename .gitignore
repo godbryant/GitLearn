@@ -5,7 +5,7 @@ __pycache__/
 
 # C extensions
 *.so
-
+GitLearn/
 # Distribution / packaging
 .Python
 build/
