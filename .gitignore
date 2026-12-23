@@ -5,7 +5,10 @@ __pycache__/
 
 # C extensions
 *.so
+
 GitLearn/
+*.class
+
 # Distribution / packaging
 .Python
 build/
