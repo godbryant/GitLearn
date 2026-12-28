@@ -15,4 +15,5 @@ print(
     "Feature1"
     "devSwitched to a new branch 'dev'"
     "git stash2"
+    "git stash3"
 )
