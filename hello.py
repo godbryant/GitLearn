@@ -16,4 +16,5 @@ print(
     "devSwitched to a new branch 'dev'"
     "git stash2"
     "git stash3"
+    "00000"
 )
